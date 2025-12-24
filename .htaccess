@@ -1,0 +1,14 @@
+Options -Indexes
+ErrorDocument 404 /www/404.php
+
+RewriteEngine On
+RewriteBase /www/
+
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^(.+?)/?$ $1.php [L]
+
+RewriteRule ^ 404.php [L]

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+<rect width="800" height="600" fill="#f3f4f6"/>
+<rect x="80" y="80" width="640" height="440" rx="18" fill="#e5e7eb" stroke="#cbd5e1" stroke-width="4"/>
+<path d="M160 420l130-140 120 110 90-95 160 180H160z" fill="#cbd5e1"/>
+<circle cx="260" cy="210" r="38" fill="#cbd5e1"/>
+<text x="400" y="320" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#6b7280">Фото товара</text>
+<text x="400" y="360" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#9ca3af">Замените файл в uploads/products</text>
+</svg>
